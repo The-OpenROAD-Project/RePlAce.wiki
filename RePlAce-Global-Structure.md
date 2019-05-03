@@ -22,20 +22,21 @@
 
 ### [TERMINAL](https://github.com/abk-openroad/RePlAce/blob/ffee1809325d780509447c196151e7f7df647107/src/global.h#L443-L498)
 - instances that are fixed.
-      FPOS pmin;
-      FPOS pmax;
-      prec area;
-      FPOS size;
-      FPOS center;
-      FPOS *pof;
-      PIN **pin;
-      char name[255];
-      int idx;
-      int netCNTinObject;
-      int pinCNTinObject;
+
+      FPOS pmin; // lower left coordinate
+      FPOS pmax; // upper right coordinate
+      prec area; // size.x * size.y
+      FPOS size; // (pmax.x - pmin.x) , (pmax.y - pmin.y)
+      FPOS center; // 0.5*(pmin.x + pmax.x), 0.5*(pmin.y + pmax.y)
+      FPOS *pof; // pin offset array.
+      PIN **pin; // pin pointer's array. Save the PIN* pointer from pinInstance
+      char name[255]; // name variable
+      int idx; // termInstance's index
+      int netCNTinObject; // net counts
+      int pinCNTinObject; // pin counts
       int IO;  // I -> 0; O -> 1
-      bool isTerminalNI;
-      prec PL_area;
+      bool isTerminalNI; // true --> have no size, false --> have nonzero size
+      prec PL_area; // ?
 
 ### [NETS](https://github.com/abk-openroad/RePlAce/blob/ffee1809325d780509447c196151e7f7df647107/src/global.h#L638-L689)
 - net information.

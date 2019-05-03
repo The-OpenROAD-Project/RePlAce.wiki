@@ -22,6 +22,21 @@
 
 ### [TERMINAL](https://github.com/abk-openroad/RePlAce/blob/ffee1809325d780509447c196151e7f7df647107/src/global.h#L443-L498)
 - instances that are fixed.
+      FPOS pmin;
+      FPOS pmax;
+      prec area;
+      FPOS size;
+      FPOS center;
+      FPOS *pof;
+      PIN **pin;
+      char name[255];
+      int idx;
+      int netCNTinObject;
+      int pinCNTinObject;
+      int IO;  // I -> 0; O -> 1
+      bool isTerminalNI;
+      prec PL_area;
+
 ### [NETS](https://github.com/abk-openroad/RePlAce/blob/ffee1809325d780509447c196151e7f7df647107/src/global.h#L638-L689)
 - net information.
 ### [PIN](https://github.com/abk-openroad/RePlAce/blob/ffee1809325d780509447c196151e7f7df647107/src/global.h#L349-L375)
